@@ -1,70 +1,230 @@
-<!-- OpenGraph разметка для страницы услуг -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="Услуги магазина техники Kenney">
-<meta property="og:description" content="Подбор техники, доставка по Миассу и регионам, установка и подключение, гарантийное обслуживание.">
-<meta property="og:url" content="https://kenney-sales.github.io/products/">
-<meta property="og:image" content="https://kenney.ru/og-services.jpg">
-<meta property="og:site_name" content="Kenney">
-<meta property="og:locale" content="ru_RU">
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги магазина техники Kenney</title>
 
-<!-- Микроразметка услуги 1: Подбор техники -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Подбор техники под задачу",
-  "description": "Консультант помогает выбрать технику под конкретную задачу, бюджет и планировку помещения. Предлагает 2–3 оптимальные модели с объяснением отличий.",
-  "provider": {
-    "@type": "Store",
-    "name": "Магазин техники Kenney",
-    "url": "https://kenney-sales.github.io/"
-  },
-  "areaServed": "Миасс"
-}
-</script>
+  <!-- === ВАША ИСХОДНАЯ РАЗМЕТКА === -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Услуги магазина техники Kenney">
+  <meta property="og:description" content="Подбор техники, доставка по Миассу и регионам, установка и подключение, гарантийное обслуживание.">
+  <meta property="og:url" content="https://kenney-sales.github.io/products/">
+  <meta property="og:image" content="https://kenney-sales.github.io/images/og-services.jpg">
+  <meta property="og:site_name" content="Kenney">
+  <meta property="og:locale" content="ru_RU">
 
-<!-- Микроразметка услуги 2: Доставка -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Offer",
-  "name": "Доставка техники",
-  "description": "Доставка по Миассу и Челябинской области в согласованный день. Подъём на этаж, осмотр товара при получении.",
-  "price": "500",
-  "priceCurrency": "RUB",
-  "availability": "https://schema.org/InStock",
-  "url": "https://kenney-sales.github.io/products/#delivery"
-}
-</script>
+  <!-- === 1. ПОДКЛЮЧЕНИЕ LIGHTBOX (CSS) === -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
 
-<!-- Микроразметка услуги 3: Установка и подключение -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Установка и подключение техники",
-  "description": "Мастер подключает технику к коммуникациям, проверяет работу в основных режимах и объясняет управление покупателю.",
-  "provider": {
-    "@type": "Store",
-    "name": "Магазин техники Kenney",
-    "url": "https://kenney-sales.github.io/"
-  },
-  "areaServed": "Миасс"
-}
-</script>
+  <!-- Стили для сетки галереи -->
+  <style>
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px 0;
+    }
+    .gallery-item { margin: 0; text-align: center; }
+    .gallery-item img {
+      width: 100%; height: 200px; object-fit: cover;
+      border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery-item img:hover { transform: scale(1.03); }
+    .gallery-item figcaption { margin-top: 8px; font-size: 14px; color: #444; }
+  </style>
 
-<!-- Микроразметка услуги 4: Гарантийное обслуживание -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Гарантийное обслуживание",
-  "description": "Приём обращений по гарантии, оформление ремонта или обмена через авторизованные сервисные центры.",
-  "provider": {
-    "@type": "Store",
-    "name": "Магазин техники Kenney",
-    "url": "https://kenney-sales.github.io/"
-  },
-  "areaServed": "Миасс"
-}
-</script>
+  <!-- === ВАША МИКРОРАЗМЕТКА УСЛУГ === -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Подбор техники под задачу",
+    "description": "Консультант помогает выбрать технику под конкретную задачу, бюджет и планировку помещения.",
+    "provider": { "@type": "Store", "name": "Магазин техники Kenney", "url": "https://kenney-sales.github.io/" },
+    "areaServed": "Миасс"
+  }
+  </script>
+  <!-- (Остальные ваши скрипты Service/Offer можно оставить здесь же) -->
+
+  <!-- === 2. МИКРОРАЗМЕТКА ИЗОБРАЖЕНИЙ (Schema.org) === -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "Галерея товаров Kenney",
+    "description": "Каталог оптимизированных изображений бытовой техники",
+    "image": [
+      {
+        "@type": "ImageObject",
+        "contentUrl": "https://kenney-sales.github.io/images/televizor-lg-4k.jpg",
+        "thumbnailUrl": "https://kenney-sales.github.io/images/mini/mini-televizor-lg-4k.jpg",
+        "description": "Большой телевизор LG Ultra HD в современной гостиной"
+      },
+      {
+        "@type": "ImageObject",
+        "contentUrl": "https://kenney-sales.github.io/images/holodilnik-beko.jpg",
+        "thumbnailUrl": "https://kenney-sales.github.io/images/mini/mini-holodilnik-beko.jpg",
+        "description": "Двухкамерный холодильник Beko с электронным дисплеем"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- === 3. АДАПТИВНОЕ ИЗОБРАЖЕНИЕ (НЕ из галереи) === -->
+  <!-- Пример для баннера или логотипа. Требование: 480, 540, 720, 1080 -->
+  <header style="padding: 20px; text-align: center;">
+    <picture>
+      <source srcset="/images/banner-1080.webp 1080w, /images/banner-720.webp 720w, /images/banner-540.webp 540w, /images/banner-480.webp 480w" type="image/webp">
+      <img 
+        src="/images/banner-720.jpg" 
+        srcset="/images/banner-1080.jpg 1080w, /images/banner-720.jpg 720w, /images/banner-540.jpg 540w, /images/banner-480.jpg 480w"
+        sizes="(max-width: 600px) 480px, (max-width: 900px) 720px, 1080px"
+        alt="Широкий ассортимент бытовой техники Kenney" 
+        title="Магазин Kenney: подбор, доставка и установка техники в Миассе"
+        loading="lazy"
+      >
+    </picture>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+    <h1>Услуги магазина техники Kenney</h1>
+    <p>Здесь идет ваш основной текст об услугах...</p>
+
+    <!-- === 4. ГАЛЕРЕЯ (15 ИЗОБРАЖЕНИЙ) === -->
+    <section id="gallery" style="margin-top: 40px;">
+      <h2>Наши товары в галерее</h2>
+      <div class="gallery-grid">
+
+        <!-- Изображение 1 -->
+        <figure class="gallery-item">
+          <a href="/images/televizor-lg-4k.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Телевизор LG с тонкой рамкой и поддержкой Smart TV для гостиной">
+            <img src="/images/mini/mini-televizor-lg-4k.jpg" alt="Большой телевизор LG Ultra HD в современной гостиной" title="Телевизор LG с тонкой рамкой и поддержкой Smart TV" loading="lazy">
+          </a>
+          <figcaption>Телевизор LG Ultra HD</figcaption>
+        </figure>
+
+        <!-- Изображение 2 -->
+        <figure class="gallery-item">
+          <a href="/images/holodilnik-beko.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Двухкамерная модель с системой No Frost и дисплеем на двери">
+            <img src="/images/mini/mini-holodilnik-beko.jpg" alt="Двухкамерный холодильник Beko с электронным дисплеем" title="Двухкамерная модель с системой No Frost и дисплеем" loading="lazy">
+          </a>
+          <figcaption>Холодильник Beko</figcaption>
+        </figure>
+
+        <!-- Изображение 3 -->
+        <figure class="gallery-item">
+          <a href="/images/stiralnaya-mashina-bosch.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Узкая модель с прямым приводом для установки в маленькой ванной">
+            <img src="/images/mini/mini-stiralnaya-mashina-bosch.jpg" alt="Узкая стиральная машина Bosch с прямым приводом" title="Узкая модель с прямым приводом для маленькой ванной" loading="lazy">
+          </a>
+          <figcaption>Стиральная машина Bosch</figcaption>
+        </figure>
+
+        <!-- Изображение 4 -->
+        <figure class="gallery-item">
+          <a href="/images/robot-pylesos-xiaomi.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Умный пылесос с функцией влажной уборки и построением карты">
+            <img src="/images/mini/mini-robot-pylesos-xiaomi.jpg" alt="Робот-пылесос Xiaomi черного цвета на светлом полу" title="Умный пылесос с функцией влажной уборки и картой" loading="lazy">
+          </a>
+          <figcaption>Робот-пылесос Xiaomi</figcaption>
+        </figure>
+
+        <!-- Изображение 5 -->
+        <figure class="gallery-item">
+          <a href="/images/posudomoechnaya-electrolux.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Компактная настольная модель, идеальная для квартир-студий">
+            <img src="/images/mini/mini-posudomoechnaya-electrolux.jpg" alt="Компактная посудомоечная машина Electrolux для дома" title="Компактная настольная модель для квартир-студий" loading="lazy">
+          </a>
+          <figcaption>Посудомоечная машина</figcaption>
+        </figure>
+
+        <!-- Изображение 6 -->
+        <figure class="gallery-item">
+          <a href="/images/konditsioner-samsung.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Сплит-система с низким уровнем шума и ночным режимом">
+            <img src="/images/mini/mini-konditsioner-samsung.jpg" alt="Настенный кондиционер Samsung с ночным режимом" title="Сплит-система с низким уровнем шума и ночным режимом" loading="lazy">
+          </a>
+          <figcaption>Кондиционер Samsung</figcaption>
+        </figure>
+
+        <!-- Изображение 7 -->
+        <figure class="gallery-item">
+          <a href="/images/gazovaya-plita-gefest.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Классическая плита с вместительной духовкой и газ-контролем">
+            <img src="/images/mini/mini-gazovaya-plita-gefest.jpg" alt="Газовая плита Gefest с вместительным духовым шкафом" title="Классическая плита с вместительной духовкой" loading="lazy">
+          </a>
+          <figcaption>Газовая плита Gefest</figcaption>
+        </figure>
+
+        <!-- Изображение 8 -->
+        <figure class="gallery-item">
+          <a href="/images/mikrovolnovka-samsung.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Инверторная технология для равномерного размораживания продуктов">
+            <img src="/images/mini/mini-mikrovolnovka-samsung.jpg" alt="Инверторная микроволновая печь Samsung для дома" title="Инверторная технология для равномерного размораживания" loading="lazy">
+          </a>
+          <figcaption>Микроволновая печь</figcaption>
+        </figure>
+
+        <!-- Изображение 9 -->
+        <figure class="gallery-item">
+          <a href="/images/noutbuk-asus.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Легкий и производительный ноутбук для студентов и работы">
+            <img src="/images/mini/mini-noutbuk-asus.jpg" alt="Легкий ноутбук ASUS для комфортной работы и учебы" title="Легкий и производительный ноутбук для студентов" loading="lazy">
+          </a>
+          <figcaption>Ноутбук ASUS</figcaption>
+        </figure>
+
+        <!-- Изображение 10 -->
+        <figure class="gallery-item">
+          <a href="/images/uvlazhnitel-ballu.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Создает здоровый микроклимат в спальне в отопительный сезон">
+            <img src="/images/mini/mini-uvlazhnitel-ballu.jpg" alt="Ультразвуковой увлажнитель воздуха Ballu в спальне" title="Создает здоровый микроклимат в отопительный сезон" loading="lazy">
+          </a>
+          <figcaption>Увлажнитель воздуха</figcaption>
+        </figure>
+
+        <!-- Изображение 11 -->
+        <figure class="gallery-item">
+          <a href="/images/vytyazhka-krona.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Тихая и мощная вытяжка для эффективного удаления запахов">
+            <img src="/images/mini/mini-vytyazhka-krona.jpg" alt="Компактная настенная вытяжка Krona для маленькой кухни" title="Тихая и мощная вытяжка для удаления запахов" loading="lazy">
+          </a>
+          <figcaption>Вытяжка Krona</figcaption>
+        </figure>
+
+        <!-- Изображение 12 -->
+        <figure class="gallery-item">
+          <a href="/images/kofemashina-delonghi.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Полностью автоматическая машина для эспрессо и капучино">
+            <img src="/images/mini/mini-kofemashina-delonghi.jpg" alt="Автоматическая кофемашина DeLonghi с дисплеем" title="Полностью автоматическая машина для эспрессо" loading="lazy">
+          </a>
+          <figcaption>Кофемашина DeLonghi</figcaption>
+        </figure>
+
+        <!-- Изображение 13 -->
+        <figure class="gallery-item">
+          <a href="/images/sistemnyj-blok.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Мощная сборка для современных игр и видеомонтажа">
+            <img src="/images/mini/mini-sistemnyj-blok.jpg" alt="Мощный системный блок для игр и профессионального монтажа" title="Мощная сборка для современных игр и видеомонтажа" loading="lazy">
+          </a>
+          <figcaption>Системный блок</figcaption>
+        </figure>
+
+        <!-- Изображение 14 -->
+        <figure class="gallery-item">
+          <a href="/images/sushilnaya-mashina.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Бережная сушка одежды с тепловым насосом для экономии">
+            <img src="/images/mini/mini-sushilnaya-mashina.jpg" alt="Сушильная машина с тепловым насосом для бережной сушки" title="Бережная сушка одежды с тепловым насосом" loading="lazy">
+          </a>
+          <figcaption>Сушильная машина</figcaption>
+        </figure>
+
+        <!-- Изображение 15 -->
+        <figure class="gallery-item">
+          <a href="/images/varochnaya-panel.jpg" class="example-image-link" data-lightbox="kenney-gallery" title="Стильная стеклокерамическая поверхность с сенсорным управлением">
+            <img src="/images/mini/mini-varochnaya-panel.jpg" alt="Электрическая варочная панель из стеклокерамики" title="Стильная стеклокерамическая поверхность с сенсором" loading="lazy">
+          </a>
+          <figcaption>Варочная панель</figcaption>
+        </figure>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- === 5. СКРИПТЫ (перед закрывающим </body>) === -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+</body>
+</html>
