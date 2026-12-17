@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
+
+  <!-- Главная страница -->
+  <url>
+    <loc>https://kenney-sales.github.io/</loc>
+    <image:image>
+      <image:loc>https://kenney-sales.github.io/icon.png</image:loc>
+      <image:title>Логотип магазина техники Kenney</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- Страница товаров -->
+  <url>
+    <loc>https://kenney-sales.github.io/products/</loc>
+    <image:image>
+      <image:loc>https://kenney-sales.github.io/products/kolonka-jbl.png</image:loc>
+      <image:title>Портативная колонка JBL для дома</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kenney-sales.github.io/products/naushniki-bloody.png</image:loc>
+      <image:title>Игровые наушники Bloody с микрофоном</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kenney-sales.github.io/products/televizor-lg-4k.jpg</image:loc>
+      <image:title>Телевизор LG Ultra HD в гостиной</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <!-- сюда же добавьте <image:image> для остальных картинок галереи -->
+  </url>
+
+</urlset>
