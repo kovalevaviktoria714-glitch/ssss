@@ -4,33 +4,93 @@
 
   <!-- Главная страница -->
   <url>
-    <loc>https://kenney-sales.github.io/</loc>
+    <loc>https://kovalevaviktoria714-glitch.github.io/SSSS/</loc>
     <image:image>
-      <image:loc>https://kenney-sales.github.io/icon.png</image:loc>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/icon.png</image:loc>
       <image:title>Логотип магазина техники Kenney</image:title>
       <image:geo_location>Миасс</image:geo_location>
     </image:image>
   </url>
 
-  <!-- Страница товаров -->
+  <!-- Страница товаров (галерея, 15 изображений) -->
   <url>
-    <loc>https://kenney-sales.github.io/products/</loc>
+    <loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/</loc>
+
     <image:image>
-      <image:loc>https://kenney-sales.github.io/products/kolonka-jbl.png</image:loc>
-      <image:title>Портативная колонка JBL для дома</image:title>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/naushniki-tws.png</image:loc>
+      <image:title>Беспроводные TWS-наушники с кейсом</image:title>
       <image:geo_location>Миасс</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>https://kenney-sales.github.io/products/naushniki-bloody.png</image:loc>
-      <image:title>Игровые наушники Bloody с микрофоном</image:title>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/smartchasy.png</image:loc>
+      <image:title>Смарт-часы с цветным экраном</image:title>
       <image:geo_location>Миасс</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>https://kenney-sales.github.io/products/televizor-lg-4k.jpg</image:loc>
-      <image:title>Телевизор LG Ultra HD в гостиной</image:title>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/klaviatura-mech.png</image:loc>
+      <image:title>Механическая клавиатура с подсветкой</image:title>
       <image:geo_location>Миасс</image:geo_location>
     </image:image>
-    <!-- сюда же добавьте <image:image> для остальных картинок галереи -->
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/mysh-gaming.png</image:loc>
+      <image:title>Игровая мышь с подсветкой</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/monitor-24.png</image:loc>
+      <image:title>Монитор 24 дюйма Full HD</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/televizor-43.png</image:loc>
+      <image:title>Телевизор 43 дюйма Full HD</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/powerbank-20000.png</image:loc>
+      <image:title>Пауэрбанк 20000 мАч с портами USB</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/kabel-usb-type-c.png</image:loc>
+      <image:title>Кабель USB Type-C в оплётке</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/mikrofon-studiynyy.png</image:loc>
+      <image:title>USB-микрофон для записи голоса</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/router-wifi.png</image:loc>
+      <image:title>Wi-Fi роутер с четырьмя антеннами</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/kolonka-bluetooth.png</image:loc>
+      <image:title>Портативная Bluetooth-колонка</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/naushniki-nakladnye.png</image:loc>
+      <image:title>Накладные наушники с амбушюрами</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/web-kamera-fullhd.png</image:loc>
+      <image:title>Веб-камера Full HD</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/naushniki-jbl-besprovodnye.png</image:loc>
+      <image:title>Беспроводные наушники JBL</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://kovalevaviktoria714-glitch.github.io/SSSS/products/naushniki-bloody-g500.png</image:loc>
+      <image:title>Игровые наушники A4Tech Bloody G500</image:title>
+      <image:geo_location>Миасс</image:geo_location>
+    </image:image>
   </url>
 
 </urlset>
