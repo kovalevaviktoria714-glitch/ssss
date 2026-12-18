@@ -1,20 +1,7 @@
 User-agent: *
 Allow: /
-Allow: /products/
-Allow: /projects/
-Allow: /team/
-Allow: /telegram/
-Allow: /vk/
-Allow: /*.jpg$
-Allow: /*.jpeg$
-Allow: /*.png$
-Allow: /*.webp$
-Allow: /*.gif$
-Allow: /*.svg$
 
-# Запрещаем только служебные папки
 Disallow: /github/
 Disallow: /admin/
 
-# Карта сайта с изображениями (по заданию)
-Sitemap: https://kenney-sales.github.io/sitemap-images.xml
+Sitemap: https://kovalevaviktoria714-glitch.github.io/ssss/sitemap-images.xml
